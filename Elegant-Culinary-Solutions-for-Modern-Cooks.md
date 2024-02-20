@@ -21,7 +21,7 @@ Sophisticated Aesthetics: The polished stainless-steel exterior not only enhance
 
 Invest in Maxima Kitchenware's Triply Stainless-Steel Cookware and experience the perfect fusion of performance, durability, and style. Transform your kitchen into a culinary haven where every dish is a masterpiece. Maximize your cooking potential with Maxima!
 
-.
+
 Free shipping on orders above Rs.999
 Buy yours today:[Maxima Kitchenware](https://maximakitchenware.com/)
 .
