@@ -7,7 +7,7 @@ Introducing Maxima Kitchenware's Best Quality Triply Stainless-Steel Collection,
 Key Features:
 Triply Construction: Our cookware features a triply construction, consisting of a stainless-steel interior, an aluminum core, and an exterior layer of stainless steel. This innovative design ensures even heat distribution, eliminating hot spots and providing precise temperature control for perfect cooking results every time.
 
-Exceptional Durability: Crafted with the finest quality 18/8 stainless steel, our cookware is built to withstand the rigors of everyday cooking. The tri-ply construction not only enhances durability but also makes the cookware compatible with all stovetops, including induction.
+Exceptional Durability: Crafted with the finest quality [18/8 stainless steel](https://maximakitchenware.com/collections/bottles), our cookware is built to withstand the rigors of everyday cooking. The tri-ply construction not only enhances durability but also makes the cookware compatible with all stovetops, including induction.
 
 Precision Engineering: The aluminum core between two layers of stainless steel is meticulously engineered to deliver rapid and uniform heat conductivity. This not only saves energy but also ensures that your dishes are cooked to perfection with consistent results.
 
